@@ -1,28 +1,93 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
-    <title>Главная</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Портфолио веб-разработчика - Великая Анастасия</title>
+    <meta name="description" content="Портфолио Анастасия Великая: веб-разработка, дизайн и учебные проекты.">
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
+    <main>
+        <section class="cover">
+            <h1>ПОРТФОЛИО</h1>
 
-    <nav>
-        <a href="index.html">Главная</a>
-        <a href="about.html">Обо мне</a>
-        <a href="contacts.html">Контакты</a>
-    </nav>
+            <p class="surname">ВЕЛИКАЯ</p>
+            <p class="firstname">АНАСТАСИЯ</p>
 
-    <h1>Моё портфолио</h1>
-    <p>Добро пожаловать на мой сайт!</p>
+            <img src="images/я.png" class="photo" alt="Великая Анастасия">
+        </section>
 
-    <img src="я.png" width="300">
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="projects.html">Веб-разработка</a>
+            <a href="design.html">Дизайн</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
 
-    <p>Здесь можно познакомиться со мной.</p>
+        <section class="light">
+            <div class="row">
+                <div class="about">
+                    <h2>ОБО МНЕ</h2>
 
-    <button onclick="hello()">Приветствие</button>
+                    <h3>Привет! Я Анастасия</h3>
 
-    <script src="script.js"></script>
+<p>Я начинающий веб-разработчик и студентка РГУ им. А. Н. Косыгина.</p>
 
+<p>Обучаюсь по направлению «Информационные системы и технологии», профиль «Информационные технологии и дизайн».</p>
+
+<p>Интересуюсь программированием и веб-дизайном. Также создаю дизайны постов для института и университета.</p>
+                </div>
+
+                <img src="images/about.png" class="about-photo" alt="фоточка">
+            </div>
+        </section>
+
+        <section class="dark">
+            <h2>МОИ НАВЫКИ</h2>
+
+            <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>PHP</span>
+                <span>SQL</span>
+                <span>GitHub</span>
+                <span>Figma</span>
+            </div>
+        </section>
+
+        <section class="light">
+            <h2>МОИ РАБОТЫ</h2>
+
+            <div class="row">
+                <div class="work-card">
+                    <p>01 WEB PROJECTS</p>
+                    <h3>ВЕБ-РАЗРАБОТКА</h3>
+
+                    <p>Мои учебные и самостоятельные проекты по программированию.</p>
+
+                    <a href="projects.html" class="button">Смотреть работы</a>
+                </div>
+
+                <div class="work-card">
+                    <p>02 DESIGN</p>
+                    <h3>ДИЗАЙН</h3>
+
+                    <p>Мои афиши, постеры и другие графические работы.</p>
+
+                    <a href="design.html" class="button">Смотреть работы</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <a href="contacts.html" class="button">Связаться со мной</a>
+    </footer>
+
+    <script src="js/script.js"></script>
 </body>
+
 </html>
