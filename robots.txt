@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://velnastasy.github.io/lab8/sitemap.xml
