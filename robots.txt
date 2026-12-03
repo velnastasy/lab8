@@ -1,4 +1,7 @@
 User-agent: *
+Disallow: /lab8/css/
+Disallow: /lab8/js/
+Disallow: /lab8/images/
 Allow: /
 
 Sitemap: https://velnastasy.github.io/lab8/sitemap.xml
