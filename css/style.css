@@ -1,0 +1,235 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400;600&family=Oswald:wght@700&display=swap');
+
+body {
+    margin: 0;
+    color: #fff5e9;
+    background-color: #591820;
+    font-family: 'Montserrat', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    background-color: #fff5e9;
+}
+
+h1, h2, .number, .work-card h3 {
+    font-family: 'Oswald', sans-serif;
+}
+
+h2 {
+    font-size: 65px;
+    margin: 0 0 30px;
+}
+
+h3 {
+    font-size: 24px;
+    margin: 0 0 20px;
+}
+
+p {
+    line-height: 1.6;
+    margin: 0 0 20px;
+}
+
+p:last-child {
+    margin-bottom: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.cover {
+    position: relative;
+    height: 100vh;
+    min-height: 550px;
+    overflow: hidden;
+    background: radial-gradient(circle, #85323c, #591820);
+}
+
+.cover h1 {
+    position: absolute;
+    top: 7%;
+    width: 100%;
+    margin: 0;
+    text-align: center;
+    font-size: 250px;
+    letter-spacing: -0.05em;
+    line-height: 1;
+}
+
+.photo {
+    position: absolute;
+    bottom: 0;
+    left: 32%;
+    height: 76%;
+}
+
+.surname, .firstname {
+    position: absolute;
+    top: 42%;
+    margin: 0;
+    font-size: 75px;
+    font-weight: 200;
+    letter-spacing: 1px;
+}
+
+.surname {
+    left: 7%;
+}
+
+.firstname {
+    right: 6%;
+}
+
+nav {
+    padding: 25px 8%;
+    text-align: center;
+    background-color: #591820;
+}
+
+nav a {
+    margin: 0 25px;
+    font-weight: 600;
+}
+
+nav a.active {
+    border-bottom: 1px solid #fff5e9;
+    padding-bottom: 5px;
+}
+
+header, .light, .dark {
+    padding: 60px 8%;
+}
+
+header, .dark {
+    background: radial-gradient(circle, #85323c, #591820);
+}
+
+header h1 {
+    font-size: 120px;
+    margin: 0 0 20px;
+    line-height: 1.2;
+}
+
+header p {
+    font-size: 18px;
+}
+
+.light {
+    background-color: #fff5e9;
+    color: #591820;
+}
+
+.dark {
+    color: #fff5e9;
+}
+
+.row {
+    display: flex;
+    gap: 25px;
+}
+
+.row + .row {
+    margin-top: 25px;
+}
+
+.about {
+    flex: 1;
+    font-size: 18px;
+}
+
+.about-photo {
+    width: 35%;
+    height: auto;
+    align-self: center;
+    border-radius: 12px;
+}
+
+.tags {
+    display: flex;
+    gap: 15px;
+}
+
+.tags span, .button {
+    padding: 12px 25px;
+    border: 1px solid currentColor;
+    border-radius: 10px;
+}
+
+.card, .work-card {
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+    border: 1px solid #85323c;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.work-card h3 {
+    font-size: 50px;
+}
+
+.number {
+    font-size: 55px;
+}
+
+.card p:last-child {
+    margin-top: auto;
+}
+
+.button {
+    display: inline-block;
+    font-weight: 600;
+    background-color: transparent;
+}
+
+.card .button, .work-card .button {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+.design-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.75fr) minmax(0, 1fr);
+    gap: 20px;
+}
+
+.side-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.design-layout img {
+    width: 100%;
+    display: block;
+    border-radius: 12px;
+}
+
+.side-grid img {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.center-work {
+    position: relative;
+}
+
+.center-work img {
+    position: absolute;
+    height: 100%;
+    object-fit: contain;
+}
+
+.main-footer {
+    background-color: #591820;
+    color: #fff5e9;
+    padding: 30px 8%;
+    text-align: center;
+}
