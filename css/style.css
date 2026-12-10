@@ -67,6 +67,7 @@ a {
     bottom: 0;
     left: 32%;
     height: 76%;
+    width: auto;
 }
 
 .surname, .firstname {
@@ -198,6 +199,7 @@ header p {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 0.75fr) minmax(0, 1fr);
     gap: 20px;
+    height: auto;
 }
 
 .side-grid {
@@ -210,6 +212,7 @@ header p {
     width: 100%;
     display: block;
     border-radius: 12px;
+    height: auto;
 }
 
 .side-grid img {
